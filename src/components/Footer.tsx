@@ -14,7 +14,7 @@ const Footer = () => {
           <div className="space-y-4 lg:col-span-1">
             <div className="flex items-center gap-2">
               <div className="w-9 h-9 rounded-lg dental-gradient flex items-center justify-center">
-                <span className="font-display text-primary-foreground font-bold text-lg leading-none">D</span>
+                <span className="font-display text-primary-foreground font-bold text-lg leading-none">S</span>
               </div>
               <span className="font-display text-xl font-semibold text-background">Sediqi Dental Implant Center</span>
             </div>

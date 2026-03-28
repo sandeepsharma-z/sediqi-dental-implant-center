@@ -25,7 +25,7 @@ const Navbar = () => {
         {/* Logo */}
         <a href="#" className="flex items-center gap-2">
           <div className="w-9 h-9 rounded-lg dental-gradient flex items-center justify-center">
-            <span className="font-display text-primary-foreground font-bold text-lg leading-none">D</span>
+            <span className="font-display text-primary-foreground font-bold text-lg leading-none">S</span>
           </div>
           <span className="font-display text-sm md:text-base lg:text-lg font-semibold text-foreground tracking-tight leading-tight">
             Sediqi <span className="dental-gradient-text">Dental Implant Center</span>
